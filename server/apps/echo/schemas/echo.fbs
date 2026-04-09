@@ -1,0 +1,13 @@
+// AI-NOTE-OWNER: Echo 앱 전용 스키마.
+// 클라이언트가 보낸 message를 그대로 돌려주는 테스트용 앱.
+//
+// AI-NOTE-OWNER: namespace를 사용하지 않는다.
+// flatc 실행 시 출력 디렉토리의 package/파일명으로 직접 생성된다.
+
+table EchoRequest {
+  message:string;
+}
+
+table EchoResponse {
+  message:string;
+}

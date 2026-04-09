@@ -1,0 +1,23 @@
+// AI-NOTE-OWNER: 공통 Envelope 스키마 - 모든 TCP 패킷의 최상위 래퍼
+// app_id로 앱 플러그인을 식별하고, message_id로 앱 내 핸들러를 식별한다.
+// payload에는 앱별 FlatBuffers 메시지 바이트가 들어간다.
+//
+// AI-NOTE-OWNER: namespace를 사용하지 않는다. flatc --go 실행 시
+// 출력 디렉토리에 package generated로 생성되어 현재 import 경로와 일치하도록 한다.
+// Dart도 마찬가지로 namespace 없이 출력 디렉토리에 직접 생성된다.
+
+// AI-NOTE-OWNER: 시스템 에러 응답. app_id=0, message_id=0일 때 payload에 담긴다.
+table ErrorResponse {
+  code:int;
+  message:string;
+}
+
+// AI-NOTE-OWNER: 와이어 프로토콜의 핵심 래퍼.
+// TCP 프레임: [4바이트 big-endian 길이][Envelope FlatBuffers 바이트]
+table Envelope {
+  app_id:ushort;
+  message_id:ushort;
+  payload:[ubyte];
+}
+
+root_type Envelope;
