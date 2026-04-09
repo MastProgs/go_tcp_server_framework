@@ -50,3 +50,4 @@ table ErrorResponse {
 - [[features/wire-protocol]] — 에러 응답 와이어 포맷
 - [[features/packet-routing]] — 라우터에서 에러 처리 흐름
 - [[features/flutter-dummy-client]] — 클라이언트 에러 표시
+- [[features/packet-flow-diagram]] — 에러 시나리오별 시퀀스 다이어그램 포함

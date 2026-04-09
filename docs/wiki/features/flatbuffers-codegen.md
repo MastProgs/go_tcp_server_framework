@@ -10,6 +10,7 @@ FlatBuffers 스키마(.fbs)를 Go/Dart 코드로 변환하는 빌드 파이프�
 
 ## 관련 파일
 - `scripts/generate_flatbuffers.ps1` — 기본 생성 스크립트 (PowerShell, Windows용)
+- `scripts/generate_flatbuffers.bat` — 보조 생성 스크립트 (CMD batch, Windows용)
 - `scripts/generate_flatbuffers.sh` — 보조 생성 스크립트 (bash)
 
 ## 스키마 원본 위치 규칙
@@ -30,8 +31,11 @@ FlatBuffers 스키마(.fbs)를 Go/Dart 코드로 변환하는 빌드 파이프�
 
 ## 실행 방법
 ```powershell
-# Windows (기본)
+# Windows — PowerShell (기본)
 powershell -File scripts/generate_flatbuffers.ps1
+
+# Windows — CMD batch (보조)
+scripts\generate_flatbuffers.bat
 
 # bash (보조)
 bash scripts/generate_flatbuffers.sh

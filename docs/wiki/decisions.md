@@ -77,12 +77,13 @@ updated: 2026-04-09
 
 ## ADR-006: Windows 기본 생성 스크립트
 
-**결정**: FlatBuffers 코드 생성의 기본 스크립트를 PowerShell(`.ps1`), 보조로 bash(`.sh`) 제공.
+**결정**: FlatBuffers 코드 생성의 기본 스크립트를 PowerShell(`.ps1`), 보조로 CMD batch(`.bat`) 및 bash(`.sh`) 제공.
 
 **근거**:
 - 유저 환경이 Windows 11
 - Flutter Windows 데스크톱이 주 타겟
 - PowerShell은 Windows에서 항상 사용 가능, 호환성 최고
+- CMD batch는 PowerShell 미사용 환경이나 CI에서의 대안 (순수 ASCII, CP949 호환)
 
 ## 관련 문서
 - [[architecture]] — 전체 아키텍처

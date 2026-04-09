@@ -52,3 +52,4 @@ updated: 2026-04-09
 - [[architecture]] — 전체 모듈 관계
 - [[features/packet-routing]] — 읽기 루프에서 라우터로의 전달
 - [[features/error-handling]] — 읽기 루프에서의 에러 처리
+- [[features/packet-flow-diagram]] — 세션 종료 및 Graceful Shutdown 흐름도 포함

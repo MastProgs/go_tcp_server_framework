@@ -78,4 +78,5 @@ main.go
 ## 관련 문서
 - [[concepts/app-plugin-interface]] — 앱 플러그인 규약
 - [[features/wire-protocol]] — 와이어 프로토콜 상세
+- [[features/packet-flow-diagram]] — 패킷 흐름도 (Mermaid 다이어그램)
 - [[decisions]] — 설계 결정사항

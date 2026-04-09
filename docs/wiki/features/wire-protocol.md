@@ -57,3 +57,4 @@ table ErrorResponse {
 - [[concepts/envelope]] — Envelope 개념 설명
 - [[features/error-handling]] — 에러 응답 규약
 - [[features/packet-routing]] — 라우팅 상세
+- [[features/packet-flow-diagram]] — 전체 패킷 흐름 시각화 (Mermaid 다이어그램)

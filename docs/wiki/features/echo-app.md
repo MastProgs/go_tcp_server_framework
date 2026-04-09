@@ -48,3 +48,4 @@ table EchoResponse {
 - [[concepts/app-plugin-interface]] — 플러그인 인터페이스 규약
 - [[features/wire-protocol]] — 와이어 프로토콜
 - [[features/flutter-dummy-client]] — 클라이언트에서 Echo 테스트하는 방법
+- [[features/packet-flow-diagram]] — Echo 앱 기반 전체 패킷 흐름 시각화

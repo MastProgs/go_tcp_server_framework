@@ -13,6 +13,7 @@
 - [[features/error-handling]] — 에러 처리: ErrorResponse 자동 전송, panic recovery
 - [[features/flutter-dummy-client]] — Flutter 더미 클라이언트: Windows TCP 테스트 도구
 - [[features/flatbuffers-codegen]] — FlatBuffers 코드 생성: 스키마 관리 및 스크립트
+- [[features/packet-flow-diagram]] — 패킷 흐름도: 클라이언트-서버 간 전체 패킷 라이프사이클 Mermaid 다이어그램
 
 ## Concepts
 - [[concepts/app-plugin-interface]] — 앱 플러그인 인터페이스: App 인터페이스 규약 및 등록 방법

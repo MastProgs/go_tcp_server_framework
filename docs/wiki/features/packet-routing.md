@@ -45,3 +45,4 @@ type Session interface {
 - [[concepts/app-plugin-interface]] — 핸들러 등록 방법
 - [[features/error-handling]] — 에러 응답 상세
 - [[features/session-management]] — 읽기 루프에서 라우터 호출
+- [[features/packet-flow-diagram]] — 라우팅 판단 흐름도 포함

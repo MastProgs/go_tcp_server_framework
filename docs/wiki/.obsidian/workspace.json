@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "architecture.md",
-                "mode": "source",
+                "file": "log.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "architecture"
+              "title": "log"
             }
           }
         ]
@@ -185,9 +185,20 @@
   },
   "active": "70e8939383d86df3",
   "lastOpenFiles": [
+    "log.md.tmp.34836.1775728379157",
+    "decisions.md.tmp.34836.1775728360389",
     "index.md",
+    "decisions.md",
+    "features/flatbuffers-codegen.md.tmp.5524.1775726310273",
+    "architecture.md",
+    "features/wire-protocol.md",
+    "features/session-management.md",
+    "features/packet-routing.md",
+    "features/packet-flow-diagram.md",
+    "features/flutter-dummy-client.md",
+    "features/flatbuffers-codegen.md",
+    "features/error-handling.md",
     "features/echo-app.md",
-    "concepts/app-plugin-interface.md",
-    "architecture.md"
+    "concepts/app-plugin-interface.md"
   ]
 }
